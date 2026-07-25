@@ -854,7 +854,7 @@ class _BoardPanel extends StatelessWidget {
                     fontSize: 14,
                     fontWeight: FontWeight.bold)),
             const SizedBox(width: 8),
-            Text('${_countTiles(state.board)} / 25',
+            Text('${_countTiles(state.board)} / 20',
                 style: const TextStyle(
                     color: Color(0xFF718096), fontSize: 11)),
           ]),
